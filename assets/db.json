@@ -1,0 +1,363 @@
+{
+  "users": [
+    {
+      "id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+      "email": "fred.marques@example.com",
+      "name": "Fred Marques",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "role": "ADMIN",
+      "createdAt": "2025-01-10T10:00:00.000Z",
+      "updatedAt": "2025-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "b1ffcd88-8b1a-4ef9-bc7e-7cc0ce491b22",
+      "email": "carlos.henrique@example.com",
+      "name": "Carlos Henrique",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=33",
+      "role": "USER",
+      "createdAt": "2025-01-11T10:00:00.000Z",
+      "updatedAt": "2025-01-11T10:00:00.000Z"
+    },
+    {
+      "id": "c2ffde77-7a2b-4ef0-ad8f-8dd1df502c33",
+      "email": "carlos.eduardo@example.com",
+      "name": "Carlos Eduardo",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=15",
+      "role": "USER",
+      "createdAt": "2025-01-12T10:00:00.000Z",
+      "updatedAt": "2025-01-12T10:00:00.000Z"
+    },
+    {
+      "id": "d3ffef66-6b3c-4ef1-be9f-9ee2ef613d44",
+      "email": "geovana.rocha@example.com",
+      "name": "Geovana Rocha",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=47",
+      "role": "USER",
+      "createdAt": "2025-01-13T10:00:00.000Z",
+      "updatedAt": "2025-01-13T10:00:00.000Z"
+    },
+    {
+      "id": "e4fff655-5c4d-4ef2-af0f-0ff3fa724e55",
+      "email": "maria.luiza@example.com",
+      "name": "Maria Luiza",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=20",
+      "role": "USER",
+      "createdAt": "2025-01-14T10:00:00.000Z",
+      "updatedAt": "2025-01-14T10:00:00.000Z"
+    },
+    {
+      "id": "f5fff644-4d5e-4ef3-af1f-1ff4fe835f66",
+      "email": "gilberto@example.com",
+      "name": "Gilberto",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=51",
+      "role": "USER",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "updatedAt": "2025-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "f6fff533-3e6f-4ef4-af2f-2ff5fa946f77",
+      "email": "carlos@example.com",
+      "name": "Carlos",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=68",
+      "role": "USER",
+      "createdAt": "2025-01-16T10:00:00.000Z",
+      "updatedAt": "2025-01-16T10:00:00.000Z"
+    },
+    {
+      "id": "f7fff422-2f7f-4ef5-af3f-3ff6fb057f88",
+      "email": "esdras@example.com",
+      "name": "Esdras",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=13",
+      "role": "USER",
+      "createdAt": "2025-01-17T10:00:00.000Z",
+      "updatedAt": "2025-01-17T10:00:00.000Z"
+    },
+    {
+      "id": "f8fff311-1f8f-4ef6-af4f-4ff7fc168f99",
+      "email": "vinicius@example.com",
+      "name": "Vinícius",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=59",
+      "role": "USER",
+      "createdAt": "2025-01-18T10:00:00.000Z",
+      "updatedAt": "2025-01-18T10:00:00.000Z"
+    },
+    {
+      "id": "f9fff200-0f9f-4ef7-af5f-5ff8fd279f00",
+      "email": "giulia@example.com",
+      "name": "Giulia",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=23",
+      "role": "USER",
+      "createdAt": "2025-01-19T10:00:00.000Z",
+      "updatedAt": "2025-01-19T10:00:00.000Z"
+    },
+    {
+      "id": "fa00fe99-9f0f-4ef8-af6f-6ff9fe380fa1",
+      "email": "philipe@example.com",
+      "name": "Philipe",
+      "password": "senha123",
+      "avatar": "https://i.pravatar.cc/150?img=70",
+      "role": "USER",
+      "createdAt": "2025-01-20T10:00:00.000Z",
+      "updatedAt": "2025-01-20T10:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Inteligência Artificial",
+      "createdAt": "2025-01-05T10:00:00.000Z",
+      "updatedAt": "2025-01-05T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "DevOps",
+      "createdAt": "2025-01-05T11:00:00.000Z",
+      "updatedAt": "2025-01-05T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Backend",
+      "createdAt": "2025-01-05T12:00:00.000Z",
+      "updatedAt": "2025-01-05T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Frontend",
+      "createdAt": "2025-01-05T13:00:00.000Z",
+      "updatedAt": "2025-01-05T13:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Agronegócio",
+      "createdAt": "2025-01-05T14:00:00.000Z",
+      "updatedAt": "2025-01-05T14:00:00.000Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "slug": "revolucao-grao-direto-agronegocio",
+      "title": "A Revolução da Grão Direto no Agronegócio",
+      "excerpt": "A Grão Direto tem transformado o setor agrícola ao introduzir tecnologia de ponta para conectar produtores e compradores de grãos. A plataforma utiliza algoritmos avançados para recomendar preços baseados em dados de mercado em tempo real. Além disso, sua interface amigável...",
+      "content": "A Grão Direto tem transformado o setor agrícola ao introduzir tecnologia de ponta para conectar produtores e compradores de grãos. A plataforma utiliza algoritmos avançados para recomendar preços baseados em dados de mercado em tempo real. Além disso, sua interface amigável e acessível facilita negociações seguras e rápidas. Baseada em Uberaba, Minas Gerais, a empresa continua a liderar a digitalização do agronegócio no Brasil, fortalecendo toda a cadeia produtiva com inovações tecnológicas. O impacto da Grão Direto vai além da simples conexão entre compradores e vendedores, ela promove transparência nos preços e reduz intermediários, trazendo mais lucratividade aos produtores rurais.",
+      "banner": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80",
+      "authorId": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+      "categoryId": 1,
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "updatedAt": "2025-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "slug": "implementando-cicd-ambientes-ageis",
+      "title": "Implementando CI/CD em Ambientes Ágeis",
+      "excerpt": "A prática de integração contínua (CI) e entrega contínua (CD) tem se tornado essencial no desenvolvimento de software moderno. Ferramentas como Jenkins, GitHub Actions e CircleCI permitem automatizar a pipeline de deploy, garantindo entregas mais rápidas e com menor...",
+      "content": "A prática de integração contínua (CI) e entrega contínua (CD) tem se tornado essencial no desenvolvimento de software moderno. Ferramentas como Jenkins, GitHub Actions e CircleCI permitem automatizar a pipeline de deploy, garantindo entregas mais rápidas e com menor probabilidade de erros. No contexto de projetos ágeis, a adoção de CI/CD não só melhora a qualidade do código como também aumenta a confiança entre as equipes de desenvolvimento e operações. Com pipelines bem configuradas, é possível reduzir significativamente o tempo de entrega de novas funcionalidades. Além disso, a automação de testes e a integração com ferramentas de monitoramento garantem que problemas sejam detectados rapidamente, permitindo correções ágeis antes que cheguem ao ambiente de produção.",
+      "banner": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80",
+      "authorId": "b1ffcd88-8b1a-4ef9-bc7e-7cc0ce491b22",
+      "categoryId": 2,
+      "createdAt": "2025-01-16T10:00:00.000Z",
+      "updatedAt": "2025-01-16T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "slug": "importancia-bancos-dados-nosql-sistemas-escalaveis",
+      "title": "A Importância de Bancos de Dados NoSQL em Sistemas Escaláveis",
+      "excerpt": "Com o crescimento exponencial de dados, bancos de dados NoSQL, como MongoDB, Cassandra e DynamoDB, têm se destacado por sua flexibilidade e escalabilidade. Diferente dos bancos de dados relacionais, os NoSQL permitem armazenar grandes volumes de dados...",
+      "content": "Com o crescimento exponencial de dados, bancos de dados NoSQL, como MongoDB, Cassandra e DynamoDB, têm se destacado por sua flexibilidade e escalabilidade. Diferente dos bancos de dados relacionais, os NoSQL permitem armazenar grandes volumes de dados não estruturados, sendo ideais para aplicações modernas como redes sociais, plataformas de e-commerce e sistemas de recomendação. O uso correto dessas tecnologias pode melhorar a performance e garantir a disponibilidade do sistema mesmo sob alta demanda. A escolha entre SQL e NoSQL depende das necessidades específicas do projeto, mas em cenários de alta escala e dados variados, o NoSQL oferece vantagens claras em termos de flexibilidade de schema e distribuição horizontal.",
+      "banner": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&q=80",
+      "authorId": "c2ffde77-7a2b-4ef0-ad8f-8dd1df502c33",
+      "categoryId": 3,
+      "createdAt": "2025-01-17T10:00:00.000Z",
+      "updatedAt": "2025-01-17T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "slug": "kubernetes-revolucionou-orquestracao-conteineres",
+      "title": "Como Kubernetes Revolucionou a Orquestração de Contêineres",
+      "excerpt": "Kubernetes se tornou a principal solução para orquestração de contêineres, permitindo a implantação, escalabilidade e gerenciamento de aplicações de forma eficiente. Empresas de todos os portes têm adotado essa tecnologia devido à sua capacidade de garantir alta...",
+      "content": "Kubernetes se tornou a principal solução para orquestração de contêineres, permitindo a implantação, escalabilidade e gerenciamento de aplicações de forma eficiente. Empresas de todos os portes têm adotado essa tecnologia devido à sua capacidade de garantir alta disponibilidade e resiliência. A configuração de clusters em Kubernetes também facilita o monitoramento de recursos e a automatização de tarefas, como balanceamento de carga e escalonamento automático. Para quem busca modernizar suas operações, Kubernetes é uma escolha indispensável. Através de conceitos como pods, services e deployments, o Kubernetes abstrai a complexidade da infraestrutura, permitindo que desenvolvedores foquem na lógica da aplicação enquanto a plataforma cuida da orquestração.",
+      "banner": "https://images.unsplash.com/photo-1667372335937-d03be6fb0a9c?w=800&q=80",
+      "authorId": "d3ffef66-6b3c-4ef1-be9f-9ee2ef613d44",
+      "categoryId": 2,
+      "createdAt": "2025-01-18T10:00:00.000Z",
+      "updatedAt": "2025-01-18T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "slug": "desafios-seguranca-arquiteturas-serverless",
+      "title": "Os Desafios da Segurança em Arquiteturas Serverless",
+      "excerpt": "As arquiteturas serverless oferecem muitas vantagens, como redução de custos e facilidade de escalabilidade. No entanto, também trazem desafios únicos de segurança. A ausência de servidores físicos não elimina a necessidade de proteger endpoints, gerenciar...",
+      "content": "As arquiteturas serverless oferecem muitas vantagens, como redução de custos e facilidade de escalabilidade. No entanto, também trazem desafios únicos de segurança. A ausência de servidores físicos não elimina a necessidade de proteger endpoints, gerenciar permissões e garantir que as funções lambdas estejam livres de vulnerabilidades. Ferramentas como AWS Lambda, Azure Functions e Google Cloud Functions exigem boas práticas de configuração e monitoramento contínuo para evitar ataques como injeção de código ou acesso não autorizado. É fundamental implementar políticas de IAM (Identity and Access Management) rigorosas, além de utilizar ferramentas de segurança como AWS WAF e realizar auditorias regulares de código e dependências.",
+      "banner": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+      "authorId": "b1ffcd88-8b1a-4ef9-bc7e-7cc0ce491b22",
+      "categoryId": 3,
+      "createdAt": "2025-01-19T10:00:00.000Z",
+      "updatedAt": "2025-01-19T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "slug": "praticas-devops-times-distribuidos",
+      "title": "Práticas de DevOps para Times Distribuídos",
+      "excerpt": "A colaboração em times distribuídos pode ser um desafio, mas práticas de DevOps ajudam a alinhar objetivos e acelerar entregas. Ferramentas como Docker, Kubernetes e Terraform garantem ambientes consistentes para desenvolvimento e produção, enquanto...",
+      "content": "A colaboração em times distribuídos pode ser um desafio, mas práticas de DevOps ajudam a alinhar objetivos e acelerar entregas. Ferramentas como Docker, Kubernetes e Terraform garantem ambientes consistentes para desenvolvimento e produção, enquanto plataformas de comunicação como Slack e Microsoft Teams mantêm a equipe conectada. A automação de tarefas rotineiras também é fundamental para que os desenvolvedores se concentrem em tarefas críticas, promovendo um fluxo de trabalho mais eficiente. Além disso, a cultura DevOps incentiva a colaboração entre desenvolvimento e operações, quebrando silos organizacionais e promovendo responsabilidade compartilhada pelo produto final. A implementação de práticas como infrastructure as code (IaC) e GitOps facilita o versionamento e auditoria de mudanças.",
+      "banner": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=800&q=80",
+      "authorId": "c2ffde77-7a2b-4ef0-ad8f-8dd1df502c33",
+      "categoryId": 2,
+      "createdAt": "2025-01-20T10:00:00.000Z",
+      "updatedAt": "2025-01-20T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440007",
+      "slug": "evolucao-desenvolvimento-frontend-frameworks-modernos",
+      "title": "A Evolução do Desenvolvimento Frontend com Frameworks Modernos",
+      "excerpt": "Nos últimos anos, o desenvolvimento frontend passou por uma grande evolução graças a frameworks como React, Angular e Vue.js. Essas ferramentas permitem a criação de interfaces dinâmicas e responsivas com maior facilidade, melhorando a experiência do...",
+      "content": "Nos últimos anos, o desenvolvimento frontend passou por uma grande evolução graças a frameworks como React, Angular e Vue.js. Essas ferramentas permitem a criação de interfaces dinâmicas e responsivas com maior facilidade, melhorando a experiência do usuário final. Além disso, a adoção de conceitos como componentização e state management trouxe mais organização ao código, facilitando a manutenção e a escalabilidade de projetos. O ecossistema JavaScript moderno também trouxe melhorias significativas em performance, com técnicas como code splitting, lazy loading e server-side rendering (SSR). Frameworks como Next.js e Nuxt.js levam essas práticas ainda mais longe, oferecendo soluções completas para aplicações web modernas com SEO otimizado e excelente performance.",
+      "banner": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&q=80",
+      "authorId": "d3ffef66-6b3c-4ef1-be9f-9ee2ef613d44",
+      "categoryId": 4,
+      "createdAt": "2025-01-21T10:00:00.000Z",
+      "updatedAt": "2025-01-21T10:00:00.000Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440008",
+      "slug": "futuro-agronegocio-grao-direto",
+      "title": "O Futuro do Agronegócio com a Grão Direto",
+      "excerpt": "A Grão Direto continua a liderar a transformação digital no agronegócio brasileiro. A empresa não apenas conecta compradores e vendedores, mas também utiliza tecnologias como aprendizado de máquina e análise preditiva para otimizar transações. Com sede...",
+      "content": "A Grão Direto continua a liderar a transformação digital no agronegócio brasileiro. A empresa não apenas conecta compradores e vendedores, mas também utiliza tecnologias como aprendizado de máquina e análise preditiva para otimizar transações. Com sede em Uberaba, Minas Gerais, a agtech está na vanguarda das inovações, trazendo mais eficiência e sustentabilidade ao setor. O uso de dados para prever tendências de mercado e gerenciar estoques em tempo real é uma das principais contribuições da Grão Direto. A plataforma também oferece insights valiosos sobre clima, logística e precificação, ajudando produtores a tomar decisões mais informadas. Com parcerias estratégicas e investimentos em pesquisa e desenvolvimento, a Grão Direto se posiciona como referência em transformação digital no agronegócio brasileiro e internacional.",
+      "banner": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+      "authorId": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+      "categoryId": 5,
+      "createdAt": "2025-01-22T10:00:00.000Z",
+      "updatedAt": "2025-01-22T10:00:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440011",
+      "content": "Ótimo artigo! Acho importante lembrar que um design system não é apenas um conjunto de componentes, mas também uma forma de pensar sobre o produto e como ele é construído.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "e4fff655-5c4d-4ef2-af0f-0ff3fa724e55",
+      "parentId": null,
+      "createdAt": "2025-01-15T12:00:00.000Z",
+      "updatedAt": "2025-01-15T12:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440012",
+      "content": "Concordo. Trata-se de criar uma linguagem compartilhada entre designers e desenvolvedores, para que todos falem a mesma língua. Um design system não é apenas um conjunto de componentes, mas também uma forma de pensar sobre o produto e como ele é construído.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "f5fff644-4d5e-4ef3-af1f-1ff4fe835f66",
+      "parentId": null,
+      "createdAt": "2025-01-15T13:00:00.000Z",
+      "updatedAt": "2025-01-15T13:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440013",
+      "content": "@Gilberto Acho que você está certo. Um bom design system ajuda a preencher a lacuna entre design e desenvolvimento, fornecendo uma base comum para que ambas as disciplinas possam trabalhar juntas.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "f6fff533-3e6f-4ef4-af2f-2ff5fa946f77",
+      "parentId": "660e8400-e29b-41d4-a716-446655440012",
+      "createdAt": "2025-01-15T14:00:00.000Z",
+      "updatedAt": "2025-01-15T14:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440014",
+      "content": "@Carlos Exatamente. Trata-se de criar uma linguagem compartilhada entre designers e desenvolvedores, para que todos falem a mesma língua. Um design system não é apenas um conjunto de componentes, mas também uma forma de pensar sobre o produto e como ele é construído.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "f7fff422-2f7f-4ef5-af3f-3ff6fb057f88",
+      "parentId": "660e8400-e29b-41d4-a716-446655440012",
+      "createdAt": "2025-01-15T15:00:00.000Z",
+      "updatedAt": "2025-01-15T15:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440015",
+      "content": "Qual é a melhor maneira de começar a criar um design system? Alguma dica ou recurso que você recomendaria?",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "f8fff311-1f8f-4ef6-af4f-4ff7fc168f99",
+      "parentId": null,
+      "createdAt": "2025-01-15T16:00:00.000Z",
+      "updatedAt": "2025-01-15T16:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440016",
+      "content": "@Vinícius Existem várias abordagens diferentes para criar um design system, mas acho que o mais importante é começar pequeno e iterar ao longo do tempo. Não tente construir tudo de uma vez; concentre-se primeiro nos padrões e componentes mais comuns, e, a partir daí, vá expandindo.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "f9fff200-0f9f-4ef7-af5f-5ff8fd279f00",
+      "parentId": "660e8400-e29b-41d4-a716-446655440015",
+      "createdAt": "2025-01-15T17:00:00.000Z",
+      "updatedAt": "2025-01-15T17:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440017",
+      "content": "@Vinícius Eu também recomendaria dar uma olhada em design systems existentes, como o Material UI, Bootstrap ou Ant Design, para ver como eles são estruturados e que tipo de documentação eles oferecem. Além disso, há ótimos livros e artigos sobre o assunto, como Atomic Design, de Brad Frost, e Modular Scale, de Nathan Curtis.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440001",
+      "authorId": "fa00fe99-9f0f-4ef8-af6f-6ff9fe380fa1",
+      "parentId": "660e8400-e29b-41d4-a716-446655440015",
+      "createdAt": "2025-01-15T18:00:00.000Z",
+      "updatedAt": "2025-01-15T18:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440018",
+      "content": "Excelente explicação sobre CI/CD! Na minha empresa implementamos com GitHub Actions e a produtividade aumentou significativamente.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440002",
+      "authorId": "e4fff655-5c4d-4ef2-af0f-0ff3fa724e55",
+      "parentId": null,
+      "createdAt": "2025-01-16T12:00:00.000Z",
+      "updatedAt": "2025-01-16T12:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440019",
+      "content": "Muito interessante a abordagem sobre NoSQL. Estou migrando um projeto para MongoDB e esse artigo esclareceu várias dúvidas.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440003",
+      "authorId": "f5fff644-4d5e-4ef3-af1f-1ff4fe835f66",
+      "parentId": null,
+      "createdAt": "2025-01-17T12:00:00.000Z",
+      "updatedAt": "2025-01-17T12:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440020",
+      "content": "Kubernetes realmente mudou o jogo! Nossa infraestrutura ficou muito mais resiliente depois que adotamos.",
+      "articleId": "550e8400-e29b-41d4-a716-446655440004",
+      "authorId": "f6fff533-3e6f-4ef4-af2f-2ff5fa946f77",
+      "parentId": null,
+      "createdAt": "2025-01-18T12:00:00.000Z",
+      "updatedAt": "2025-01-18T12:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440021",
+      "content": "A segurança em serverless é realmente um tópico que precisa de mais atenção. Ótimo artigo!",
+      "articleId": "550e8400-e29b-41d4-a716-446655440005",
+      "authorId": "f7fff422-2f7f-4ef5-af3f-3ff6fb057f88",
+      "parentId": null,
+      "createdAt": "2025-01-19T12:00:00.000Z",
+      "updatedAt": "2025-01-19T12:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440022",
+      "content": "Como desenvolvedor frontend, confirmo que React mudou completamente a forma como construímos interfaces!",
+      "articleId": "550e8400-e29b-41d4-a716-446655440007",
+      "authorId": "f8fff311-1f8f-4ef6-af4f-4ff7fc168f99",
+      "parentId": null,
+      "createdAt": "2025-01-21T12:00:00.000Z",
+      "updatedAt": "2025-01-21T12:00:00.000Z"
+    },
+    {
+      "id": "660e8400-e29b-41d4-a716-446655440023",
+      "content": "A Grão Direto é um exemplo incrível de como a tecnologia pode transformar setores tradicionais. Parabéns pelo trabalho!",
+      "articleId": "550e8400-e29b-41d4-a716-446655440008",
+      "authorId": "f9fff200-0f9f-4ef7-af5f-5ff8fd279f00",
+      "parentId": null,
+      "createdAt": "2025-01-22T12:00:00.000Z",
+      "updatedAt": "2025-01-22T12:00:00.000Z"
+    }
+  ]
+}
