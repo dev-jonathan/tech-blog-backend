@@ -12,6 +12,14 @@
 
 API REST completa para blog técnico com arquitetura modular, Clean Architecture e documentação Swagger.
 
+## Demo
+
+
+[![Watch Demo](https://img.youtube.com/vi/7RCv6NP4y4g/0.jpg)](https://youtu.be/7RCv6NP4y4g)
+
+Clique na miniatura para assistir
+
+
 ---
 
 ## 📋 Índice
