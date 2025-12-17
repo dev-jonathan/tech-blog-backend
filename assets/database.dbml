@@ -1,0 +1,81 @@
+// Tech Blog Database Schema
+// Use DBML to define your database structure
+// Docs: https://dbml.dbdiagram.io/docs
+
+Project tech_blog {
+  database_type: 'PostgreSQL'
+  Note: 'API REST para blog técnico com artigos, usuários, categorias e comentários'
+}
+
+Table users {
+  id uuid [primary key, note: 'UUID v4']
+  email varchar(100) [unique, not null]
+  name varchar(50) [not null]
+  password varchar(128) [not null, note: 'Hashed password']
+  avatar varchar(2048) [null, note: 'URL do avatar']
+  role varchar(20) [not null, default: 'USER', note: 'USER ou ADMIN']
+  createdAt timestamp [not null, default: `now()`]
+  updatedAt timestamp [not null, default: `now()`]
+  
+  Indexes {
+    email [unique]
+  }
+  
+  Note: 'Usuários do sistema (autores e comentadores)'
+}
+
+Table categories {
+  id integer [primary key, increment]
+  name varchar(50) [unique, not null]
+  createdAt timestamp [not null, default: `now()`]
+  updatedAt timestamp [not null, default: `now()`]
+  
+  Indexes {
+    name [unique]
+  }
+  
+  Note: 'Categorias para classificar artigos'
+}
+
+Table articles {
+  id uuid [primary key, note: 'UUID v4']
+  slug varchar(255) [unique, not null, note: 'URL-friendly, gerado automaticamente']
+  title varchar(100) [not null]
+  excerpt varchar(300) [null, note: 'Resumo do artigo, gerado automaticamente se vazio']
+  content text [not null]
+  banner varchar(2048) [null, note: 'URL do banner']
+  authorId uuid [not null, ref: > users.id]
+  categoryId integer [not null, ref: > categories.id]
+  createdAt timestamp [not null, default: `now()`]
+  updatedAt timestamp [not null, default: `now()`]
+  
+  Indexes {
+    slug [unique]
+    authorId
+    categoryId
+  }
+  
+  Note: 'Artigos do blog (posts técnicos)'
+}
+
+Table comments {
+  id uuid [primary key, note: 'UUID v4']
+  content text [not null]
+  articleId uuid [not null, ref: > articles.id]
+  authorId uuid [not null, ref: > users.id]
+  parentId uuid [null, ref: > comments.id, note: 'NULL = comentário raiz, UUID = resposta a outro comentário']
+  createdAt timestamp [not null, default: `now()`]
+  updatedAt timestamp [not null, default: `now()`]
+  
+  Indexes {
+    articleId
+    authorId
+    parentId
+  }
+  
+  Note: 'Comentários em artigos (suporta respostas aninhadas)'
+}
+
+// Relacionamentos
+
+
